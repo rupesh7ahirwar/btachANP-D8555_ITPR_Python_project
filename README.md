@@ -1,78 +1,123 @@
-# btachANP-D8555_ITPR_Python_project
+🎓 Student Marks Management System – Python
 
-students = [
-    {
-        "roll_no":1101,
-        "Name":"Rohit",
-        "Branch":"Data science",
-        "Python": 89,
-        "SQL":85,
-        "Excel":98,
-        "PowerBi":99
-    },
-    {
-        "roll_no":1102,
-        "Name":"Mohit",
-        "Branch":"Data science",
-        "Python": 81,
-        "SQL":89,
-        "Excel":94,
-        "PowerBi":96
-    }
-]
-def total_marks(students):
-    total = students["Python"] + students["SQL"] + students["Excel"] + students["PowerBi"]
-    return total
+A simple Python-based project to manage student academic records, calculate total marks, average marks, and percentage.
 
-def average(students):
-    total = total_marks(students)
-    return total/4
+📌 Project Description
 
-def perenctage(students):
-    total = total_marks(students)
-    return (total/400) * 100
-    
-def check_result(students):
-    if students["Python"] < 40:
-        return "Fail"
-    elif students["SQL"] < 40:
-        return "Fail"
-    elif students["Excel"] < 40:
-        return "Fail"
-    elif students["PowerBi"] < 40:
-        return "Fail"
-    else:
-        return "Pass"
+This project is developed using Python. It stores student information such as Roll Number, Name, Branch, and subject-wise marks.
 
-def grade(students):
-    result = check_result(students)
-    if result == "Fail":
-        return "Fail"
-    avg = average(students)
-    if avg >=90:
-        return "A+"
-    elif avg >= 80:
-        return "A"
-    elif avg >=70:
-        return "B+"
-    elif avg >=60:
-        return "B"
-    elif avg >=50:
-        return "C"
-    elif avg >=40:
-        return "D"
-    else:
-        return "F"
+The main objective is to calculate students' academic performance using Python functions and dictionary data structures.
 
-for i in students:
-    print("=====================================")
-    print("Student Performance Records")
-    print("="*40)
-    print("Student Roll no:",i["roll_no"])
-    print("Student Name:", i["Name"])
-    print("Total Marks:", total_marks(i))
-    print("Average Marks:",average(i))
-    print("Percentage Marks%:",perenctage(i))
-    print("Result", check_result(i))
-    print("Grade: ",grade(i))
-    print("=" * 40)
+🚀 Features
+
+Store student details.
+
+Manage subject-wise marks.
+
+Calculate total marks.
+
+Calculate average marks.
+
+Calculate percentage.
+
+Support multiple student records.
+
+Easy to update and maintain.
+
+🛠️ Technologies Used
+
+Python 3
+
+Python Dictionaries
+
+Python Lists
+
+Functions
+
+📂 Project Structure
+
+btachANP-D8555_ITPR_Python_project/
+│
+├── main.py
+├── README.md
+└── .gitignore
+
+📊 Subjects
+
+The project currently includes four subjects:
+
+Subject
+
+Maximum Marks
+
+Python
+
+100
+
+SQL
+
+100
+
+Excel
+
+100
+
+Power BI
+
+100
+
+Total
+
+400
+
+💻 Current Functionality
+
+total_marks() – Calculates total marks.
+
+average() – Calculates average marks.
+
+percentage() – Calculates percentage.
+
+▶️ How to Run
+
+Clone the repository:
+
+git clone YOUR_REPOSITORY_URL
+
+Open the project folder:
+
+cd btachANP-D8555_ITPR_Python_project
+
+Run the Python file:
+
+python main.py
+
+🔮 Future Improvements
+
+Calculate student percentage.
+
+Calculate grades (A+, A, B, C).
+
+Display complete student report cards.
+
+Search students by roll number.
+
+Add new student records.
+
+Update existing student details.
+
+Delete student records.
+
+Find topper of the class.
+
+Sort students by percentage.
+
+Store student records in CSV or database.
+
+Add a user-friendly interface.
+
+👨‍💻 Developer
+
+Rupesh Ahirwar
+
+Python Development Project
